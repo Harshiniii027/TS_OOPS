@@ -1,0 +1,16 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+var Student_1 = require("./Student");
+var Faculty_1 = require("./Faculty");
+var Staff_1 = require("./Staff");
+var student = new Student_1.Student("Alice", 20, "123 Main St");
+student.study();
+student.displayAddress();
+console.log("--------------------------");
+var faculty = new Faculty_1.Faculty("Dr. Smith", 45, "456 College Ave");
+faculty.teach();
+faculty.displayAddress();
+console.log("--------------------------");
+var staff = new Staff_1.Staff("Mr. Johnson", 35, "789 University Blvd");
+staff.work();
+staff.displayAddress();
